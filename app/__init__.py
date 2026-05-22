@@ -1,0 +1,1 @@
+"""Application scraper implementations."""
